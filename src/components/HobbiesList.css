@@ -1,0 +1,21 @@
+.hobbies-container {
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid #444;
+    border-radius: 8px;
+    background-color: #fafafa;
+    text-align: center;
+}
+
+.hobby-list {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.hobby-item {
+    padding: 5px 0;
+    font-size: 18px;
+    color: #333;
+}
